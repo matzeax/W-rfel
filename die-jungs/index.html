@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Jungs</title>
+<meta name="claude:search" content="Gruppenseite im rot-gelben Plakatstil mit gezeichnetem Hund, einer Bildergalerie zum seitlichen Scrollen, einem PayPal-Spendenbereich mit Betragsauswahl und einer Spender-Top-Liste als Siegertreppchen. Eine zweite Ansicht zeigt eine Siege-Bestenliste für ein Würfelspiel vor einer Wüstenkulisse. Ähnlich einer Vereins- oder Spendenseite.">
+<meta name="description" content="Die Jungs: Bilder, Spenden per PayPal, Top-Liste und unsere BANG!-Bestenliste.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Rye&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1311);--ink:light-dark(#1d1512,#f6eee9);--mut:light-dark(#6b5a52,#c2b1a8);--red:light-dark(#c4331a,#a62d18);--rt:light-dark(#c4331a,#ff8a6b);--sun:#ffc83d;--sand:light-dark(#fff1dc,#2a1d18);--line:light-dark(#ecdccb,#3d2c25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(40px,6vw,52px)}h2{font-size:clamp(32px,4.4vw,46px)}
+p{margin:0 0 1em;max-width:62ch}
+img{max-width:100%;display:block}a{color:inherit}
+.band{padding-block:clamp(36px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 24px;border-radius:999px;font:600 17px Archivo,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.gelb{background:var(--sun);color:#1d1512}.rot{background:var(--red);color:#fff}
+.klein{font-size:14px;color:var(--mut)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="wf">
+      <polygon points="0,15 35,0 70,15 35,30" fill="#fff"/>
+      <polygon points="0,15 35,30 35,70 0,55" fill="#ece4dc"/>
+      <polygon points="35,30 70,15 70,55 35,70" fill="#cfc4b8"/>
+      <ellipse cx="35" cy="15" rx="6" ry="3.2" fill="#c4331a"/>
+      <ellipse cx="10.5" cy="31.5" rx="3.6" ry="4.6" fill="#c4331a"/>
+      <ellipse cx="24.5" cy="53.5" rx="3.6" ry="4.6" fill="#c4331a"/>
+      <ellipse cx="43.75" cy="36.25" rx="3.6" ry="4.6" fill="#9e2914"/>
+      <ellipse cx="52.5" cy="42.5" rx="3.6" ry="4.6" fill="#9e2914"/>
+      <ellipse cx="61.25" cy="48.75" rx="3.6" ry="4.6" fill="#9e2914"/>
+    </g>
+  </defs>
+</svg>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;padding:8px max(5vw,16px)}
+.marke{display:flex;align-items:center;gap:8px;font-weight:800;font-size:21px;text-decoration:none;margin-right:auto;min-height:44px}
+.links{display:flex;gap:2px;overflow-x:auto}
+.links a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border-radius:999px;font-weight:600;text-decoration:none}
+.links a:hover,.links a[aria-current]{background:rgba(255,255,255,.18)}
+</style>
+<nav aria-label="Hauptnavigation">
+  <a class="marke" href="#start">
+    <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><g fill="#ffc83d"><ellipse cx="16" cy="21" rx="7.5" ry="6.5"/><ellipse cx="7" cy="13" rx="3" ry="3.8"/><ellipse cx="12.5" cy="7.5" rx="3" ry="3.8"/><ellipse cx="19.5" cy="7.5" rx="3" ry="3.8"/><ellipse cx="25" cy="13" rx="3" ry="3.8"/></g></svg>
+    Die Jungs
+  </a>
+  <div class="links">
+    <a href="#bilder">Bilder</a>
+    <a href="#spenden">Spenden</a>
+    <a href="#topliste">Top-Liste</a>
+    <a href="#bang">BANG!</a>
+  </div>
+</nav>
+
+<div id="v-start">
+
+<style>
+.hero{background:var(--red);color:#fff;padding-top:clamp(20px,3vw,44px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:16px 32px}
+.hero .txt{align-self:center;padding-bottom:clamp(24px,4vw,56px)}
+.hero p{font-size:19px}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hohl{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.hund{width:100%;height:auto;max-height:460px;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.hund{max-height:300px}}
+</style>
+<header class="band hero" id="start">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Die Jungs</h1>
+      <p>Freunde, Spieleabende, gemeinsame Aktionen. Mit deiner Spende unterstützt du, was wir als Gruppe vorhaben, und landest auf unserer Top-Liste.</p>
+      <div class="knoepfe">
+        <a class="btn gelb" href="#spenden">Jetzt spenden</a>
+        <a class="btn hohl" href="#topliste">Zur Top-Liste</a>
+      </div>
+    </div>
+    <svg class="hund" viewBox="0 0 400 420" role="img" aria-label="Unser Hund mit gelbem Halstuch, daneben ein Würfel">
+      <defs><clipPath id="hk"><circle cx="200" cy="162" r="78"/></clipPath></defs>
+      <circle cx="210" cy="225" r="178" fill="#fff" opacity=".09"/>
+      <circle cx="210" cy="225" r="122" fill="#fff" opacity=".08"/>
+      <ellipse cx="215" cy="400" rx="150" ry="13" fill="#000" opacity=".2"/>
+      <ellipse cx="72" cy="400" rx="44" ry="8" fill="#000" opacity=".18"/>
+      <path d="M290 355 C352 345 368 292 338 262" fill="none" stroke="#8a5428" stroke-width="22" stroke-linecap="round"/>
+      <path d="M120 397 C108 300 140 228 200 222 C262 228 292 300 280 397 Z" fill="#c98a4b"/>
+      <path d="M238 230 C272 246 290 310 280 397 L250 397 C256 322 252 268 238 230 Z" fill="#a8692f"/>
+      <path d="M168 397 C164 322 180 284 200 282 C220 284 236 322 232 397 Z" fill="#f3dcc0"/>
+      <rect x="148" y="318" width="40" height="80" rx="19" fill="#c98a4b"/>
+      <rect x="212" y="318" width="40" height="80" rx="19" fill="#b97a3d"/>
+      <ellipse cx="168" cy="395" rx="25" ry="11" fill="#f3dcc0"/>
+      <ellipse cx="232" cy="395" rx="25" ry="11" fill="#e6cba8"/>
+      <path d="M136 236 Q200 266 264 236 L206 306 Q200 312 194 306 Z" fill="#ffc83d"/>
+      <path d="M200 258 Q232 252 264 236 L206 306 Z" fill="#e3a51c"/>
+      <circle cx="200" cy="254" r="9" fill="#e3a51c"/>
+      <path d="M134 118 C96 116 88 196 110 222 C128 212 142 172 152 134 Z" fill="#7a4a22"/>
+      <path d="M266 118 C304 116 312 196 290 222 C272 212 258 172 248 134 Z" fill="#62391a"/>
+      <circle cx="200" cy="162" r="78" fill="#ad6e33"/>
+      <circle cx="189" cy="152" r="78" fill="#c98a4b" clip-path="url(#hk)"/>
+      <path d="M138 128 A70 70 0 0 1 196 92" fill="none" stroke="#e6b27a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M200 104 C191 132 188 158 190 174 L210 174 C212 158 209 132 200 104 Z" fill="#f3dcc0"/>
+      <ellipse cx="200" cy="198" rx="48" ry="35" fill="#f3dcc0"/>
+      <ellipse cx="160" cy="192" rx="10" ry="6" fill="#ff8a7a" opacity=".4"/>
+      <ellipse cx="240" cy="192" rx="10" ry="6" fill="#ff8a7a" opacity=".4"/>
+      <path d="M191 211 Q192 240 200 240 Q208 240 209 211 Q200 216 191 211 Z" fill="#ff7b8b"/>
+      <path d="M200 217 L200 232" stroke="#e05a6c" stroke-width="2" stroke-linecap="round"/>
+      <path d="M200 196 Q200 211 185 213 M200 196 Q200 211 215 213" fill="none" stroke="#2a1a12" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="200" cy="184" rx="17" ry="12" fill="#2a1a12"/>
+      <ellipse cx="194" cy="180" rx="5" ry="3" fill="#fff" opacity=".55"/>
+      <circle cx="171" cy="148" r="10.5" fill="#2a1a12"/>
+      <circle cx="229" cy="148" r="10.5" fill="#2a1a12"/>
+      <circle cx="174.5" cy="144.5" r="3.5" fill="#fff"/>
+      <circle cx="232.5" cy="144.5" r="3.5" fill="#fff"/>
+      <path d="M160 130 Q170 123 180 128 M220 128 Q230 123 240 130" fill="none" stroke="#7a4a22" stroke-width="4" stroke-linecap="round"/>
+      <use href="#wf" transform="translate(30 318) scale(1.15)"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.galkopf{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin-bottom:20px}
+.galkopf p{margin:0}
+.pfeile{display:flex;gap:10px}
+.pfeil{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 22px/1 Archivo,sans-serif;cursor:pointer}
+.pfeil:hover{border-color:var(--red)}
+.galerie{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.galerie figure{flex:0 0 min(80%,540px);scroll-snap-align:start;margin:0}
+.rahmen{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:var(--sand)}
+.rahmen img{width:100%;height:100%;object-fit:cover}
+.platz{position:absolute;inset:0;display:none;place-content:center;justify-items:center;gap:6px;text-align:center;padding:16px;color:var(--mut)}
+.platz b{color:var(--ink);font-size:19px}
+.leer img{display:none}.leer .platz{display:grid}
+figcaption{font-weight:600;margin-top:10px;font-size:17px}
+</style>
+<section class="band" id="bilder">
+  <div class="wrap">
+    <div class="galkopf">
+      <div>
+        <h2>Ein paar Eindrücke</h2>
+        <p class="klein">Zum Durchwischen, oder mit den Pfeilen blättern.</p>
+      </div>
+      <div class="pfeile">
+        <button class="pfeil" id="zurueck" type="button" aria-label="Vorheriges Bild">‹</button>
+        <button class="pfeil" id="weiter" type="button" aria-label="Nächstes Bild">›</button>
+      </div>
+    </div>
+    <div class="galerie" id="galerie" tabindex="0" aria-label="Bildergalerie">
+      <figure>
+        <div class="rahmen">
+          <img src="bilder/foto1.jpg" alt="Die Jungs">
+          <div class="platz"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b>Foto folgt</b><span>Platzhalter für bilder/foto1.jpg</span></div>
+        </div>
+        <figcaption>Die Jungs</figcaption>
+      </figure>
+      <figure>
+        <div class="rahmen">
+          <img src="bilder/foto2.jpg" alt="Unser Hund">
+          <div class="platz"><svg width="44" height="44" viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><ellipse cx="16" cy="21" rx="7.5" ry="6.5"/><ellipse cx="7" cy="13" rx="3" ry="3.8"/><ellipse cx="12.5" cy="7.5" rx="3" ry="3.8"/><ellipse cx="19.5" cy="7.5" rx="3" ry="3.8"/><ellipse cx="25" cy="13" rx="3" ry="3.8"/></g></svg><b>Hundefoto folgt</b><span>Platzhalter für bilder/foto2.jpg</span></div>
+        </div>
+        <figcaption>Unser Hund</figcaption>
+      </figure>
+      <figure>
+        <div class="rahmen">
+          <img src="bilder/foto3.jpg" alt="Spieleabend">
+          <div class="platz"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/></svg><b>Foto folgt</b><span>Platzhalter für bilder/foto3.jpg</span></div>
+        </div>
+        <figcaption>Spieleabend</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.spenden{background:var(--sand)}
+.sp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:820px){.sp{grid-template-columns:minmax(0,1fr)}}
+.weg{list-style:none;padding:0;margin:26px 0 22px;display:grid;gap:16px}
+.weg li{position:relative;padding-left:42px;font-weight:600;font-size:17px}
+.weg li::before{content:"";position:absolute;left:4px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--sand)}
+.weg li:not(:last-child)::after{content:"";position:absolute;left:13px;top:24px;bottom:-18px;width:2px;background:var(--red)}
+.karte{background:var(--bg);border-radius:24px;padding:clamp(20px,3vw,34px);box-shadow:0 14px 40px rgba(90,30,10,.14)}
+.karte h3{font-size:24px}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+.chip{min-height:54px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 18px Archivo,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.karte label{display:block;font-weight:600;margin-bottom:6px}
+.feld{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.feld input{flex:1;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px Archivo,sans-serif;padding:0 14px}
+.feld span{font-weight:800;font-size:20px}
+#paypal{width:100%;min-height:58px;font-size:19px}
+.hinweis{background:var(--sun);color:#1d1512;border-radius:12px;padding:10px 14px;margin:12px 0 0;font-weight:600}
+.karte .klein{margin:14px 0 0}
+</style>
+<section class="band spenden" id="spenden">
+  <div class="wrap sp">
+    <div>
+      <h2>Unterstütze Die Jungs</h2>
+      <p>Jeder Betrag hilft. Gesammelt wird über das PayPal-Konto von Matthias Ax.</p>
+      <ol class="weg">
+        <li>Betrag wählen</li>
+        <li>Bei PayPal spenden und deinen Namen in die Nachricht schreiben</li>
+        <li>Wir tragen dich in die Top-Liste ein</li>
+      </ol>
+      <p class="klein">Lieber anonym? Schreib einfach „anonym“ in die Nachricht.</p>
+    </div>
+    <div class="karte">
+      <h3>Wie viel möchtest du geben?</h3>
+      <div class="chips" role="group" aria-label="Betrag wählen">
+        <button class="chip" type="button" data-b="10" aria-pressed="false">10 €</button>
+        <button class="chip" type="button" data-b="20" aria-pressed="true">20 €</button>
+        <button class="chip" type="button" data-b="50" aria-pressed="false">50 €</button>
+        <button class="chip" type="button" data-b="100" aria-pressed="false">100 €</button>
+      </div>
+      <label for="eigen">Oder eigener Betrag</label>
+      <div class="feld"><input id="eigen" type="number" min="1" step="1" inputmode="numeric" placeholder="z. B. 30"><span>€</span></div>
+      <a class="btn rot" id="paypal" href="#spenden" target="_blank" rel="noopener">20 € mit PayPal spenden</a>
+      <p class="hinweis" id="pphinweis" hidden>Der PayPal-Link wird gerade eingerichtet. Schau bald wieder vorbei!</p>
+      <p class="klein">Du wirst zu PayPal weitergeleitet und kannst den Betrag dort noch ändern.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl-kopf{text-align:center}
+.tl-kopf p{margin:0 auto}
+.podest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:clamp(8px,2vw,22px);max-width:860px;margin:34px auto 0;border-bottom:4px solid var(--ink)}
+.stufe{display:flex;flex-direction:column;justify-content:flex-end;text-align:center}
+.wer{display:grid;justify-items:center;gap:2px;padding:0 4px 12px}
+.wer b{font-size:clamp(16px,2.4vw,22px);line-height:1.15;overflow-wrap:break-word}
+.wer .eur{font-weight:800;font-size:clamp(20px,3.4vw,34px);color:var(--rt);line-height:1.1}
+.wer .offen{color:var(--mut)}
+.wer a{font-size:14px;font-weight:600;color:var(--rt)}
+.bsp{font-style:normal;font-size:13px;font-weight:600;color:var(--mut);border:1.5px solid currentColor;border-radius:999px;padding:1px 10px;margin-top:4px}
+.block{display:grid;place-items:center;border-radius:14px 14px 0 0;background:var(--red);color:#fff;font-weight:800;font-size:clamp(30px,5vw,52px)}
+.p1 .block{height:clamp(130px,18vw,190px);background:var(--sun);color:#1d1512}
+.p2 .block{height:clamp(95px,13vw,135px)}.p3 .block{height:clamp(70px,9vw,98px)}
+.rest{list-style:none;padding:0;margin:8px auto 0;max-width:860px}
+.rest li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:6px 14px;padding:14px 4px;border-bottom:1px solid var(--line)}
+.rest .nr{font-weight:800;font-size:20px;color:var(--mut)}
+.rest .nm{font-weight:600;font-size:17px}
+.rest b{font-size:19px}
+.rest .bal{grid-column:2/4;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.rest .bal i{display:block;height:100%;background:var(--red)}
+#bsp-hinweis{text-align:center;margin:18px auto 0}
+</style>
+<section class="band" id="topliste">
+  <div class="wrap">
+    <div class="tl-kopf">
+      <h2>Top-Liste unserer Spender</h2>
+      <p class="klein" id="summe"></p>
+    </div>
+    <div class="podest" id="podest"></div>
+    <ol class="rest" id="rest"></ol>
+    <p class="klein" id="bsp-hinweis" hidden>Einträge mit „Beispiel“ sind nur ein Muster und keine echte Spende. Sie verschwinden, sobald die erste echte Spende eingetragen ist.</p>
+  </div>
+</section>
+
+<style>
+.teaser{background:var(--red);color:#fff}
+.teaser .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 32px}
+.teaser h2{font-family:Rye,Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,40px);margin:0}
+.teaser p{margin:6px 0 0}
+.teaser svg{width:120px;height:auto;flex:none}
+.teaser .zeile{display:flex;align-items:center;gap:20px}
+</style>
+<section class="band teaser">
+  <div class="wrap">
+    <div class="zeile">
+      <svg viewBox="0 0 160 90" aria-hidden="true"><ellipse cx="80" cy="84" rx="70" ry="6" fill="#000" opacity=".2"/><use href="#wf" transform="translate(10 4) scale(1.15)"/><use href="#wf" transform="translate(88 28) scale(.82)"/></svg>
+      <div>
+        <h2>BANG! The Dice Game</h2>
+        <p>Unser Spiel. Wer hat die meisten Siege?</p>
+      </div>
+    </div>
+    <a class="btn gelb" href="#bang">Zur Siege-Bestenliste</a>
+  </div>
+</section>
+
+</div>
+
+<div id="v-bang" hidden>
+
+<style>
+.bangkopf{background:linear-gradient(#ad2d17,#e2602b 72%,#f2964a);color:#fff;padding-bottom:0}
+.bangkopf h1{font-family:Rye,Georgia,serif;font-weight:400;font-size:clamp(36px,6vw,52px);line-height:1.1}
+.bangkopf p{font-size:19px}
+.wueste{display:block;width:100%;height:clamp(150px,24vw,270px);margin-top:12px}
+</style>
+<header class="band bangkopf">
+  <div class="wrap">
+    <h1>BANG! The Dice Game</h1>
+    <p>Unser Spiel. Hier zählt jeder gewonnene Abend: Wer die meisten Siege holt, steht ganz oben.</p>
+  </div>
+  <svg class="wueste" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="860" cy="196" r="140" fill="#ffd877" opacity=".22"/>
+    <circle cx="860" cy="196" r="96" fill="#ffd877"/>
+    <path d="M0 205 L120 205 L140 150 L290 150 L310 205 L560 205 L585 166 L700 166 L722 205 L1200 205 L1200 260 L0 260 Z" fill="#c9562c"/>
+    <path d="M0 225 L380 225 L395 190 L470 190 L486 225 L960 225 L976 198 L1060 198 L1076 225 L1200 225 L1200 260 L0 260 Z" fill="#a8401f"/>
+    <path d="M0 238 Q300 222 600 236 T1200 232 L1200 260 L0 260 Z" fill="#6e2a14"/>
+    <g transform="translate(150 0)">
+      <g fill="#2f4a24"><rect x="200" y="148" width="24" height="96" rx="12"/><rect x="176" y="176" width="16" height="42" rx="8"/><rect x="176" y="206" width="34" height="14" rx="7"/><rect x="232" y="164" width="16" height="46" rx="8"/><rect x="214" y="198" width="34" height="14" rx="7"/></g>
+      <rect x="204" y="156" width="5" height="80" rx="2.5" fill="#4d6b38"/>
+    </g>
+    <g transform="translate(1010 120) scale(.6)">
+      <g fill="#3a5a2c"><rect x="0" y="40" width="24" height="96" rx="12"/><rect x="-24" y="68" width="16" height="42" rx="8"/><rect x="-24" y="98" width="34" height="14" rx="7"/></g>
+    </g>
+    <ellipse cx="582" cy="247" rx="96" ry="8" fill="#000" opacity=".28"/>
+    <use href="#wf" transform="translate(500 158) scale(1.25)"/>
+    <use href="#wf" transform="translate(604 186) scale(.85)"/>
+  </svg>
+</header>
+
+<style>
+.siege{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;max-width:900px}
+.siege li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:6px 16px;padding:14px 18px;border-radius:16px;background:var(--sand)}
+.siege .nr{grid-row:1/span 2;display:grid;place-items:center;font-weight:800;font-size:26px}
+.siege .nm{font-weight:600;font-size:18px}
+.siege .balken{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.siege .balken i{display:block;height:100%;background:var(--red)}
+.siege .zahl{grid-row:1/span 2;grid-column:3;text-align:right;font-weight:800;font-size:32px;line-height:1}
+.siege .zahl small{display:block;font-size:13px;font-weight:600;color:var(--mut)}
+.siege .erster{background:var(--sun);color:#1d1512}
+.siege .erster .balken{background:rgba(0,0,0,.14)}
+.siege .erster small{color:#5a4a20}
+#siege-bsp{margin-top:16px}
+.verlag{margin-top:28px}
+</style>
+<section class="band" id="siege">
+  <div class="wrap">
+    <h2>Siege-Bestenliste</h2>
+    <ol class="siege" id="siegliste"></ol>
+    <p class="klein" id="siege-bsp" hidden>Beispielwerte: Echte Namen und Siege werden noch eingetragen.</p>
+    <p class="klein verlag">BANG! The Dice Game ist ein Spiel von dV Giochi. Das hier ist unsere private Bestenliste ohne Verbindung zum Verlag.</p>
+  </div>
+</section>
+
+</div>
+
+<style>
+.fuss{background:#1d1512;color:#f6eee9;padding-block:32px}
+.fuss .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px}
+.fuss b{font-size:19px}
+.fuss nav{all:unset;display:flex;flex-wrap:wrap;gap:4px 18px}
+.fuss a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+.fuss a:hover{text-decoration:underline}
+.fuss p{margin:0;font-size:14px;color:#c2b1a8}
+</style>
+<footer class="band fuss">
+  <div class="wrap">
+    <b>Die Jungs</b>
+    <nav aria-label="Fußzeile"><a href="#bilder">Bilder</a><a href="#spenden">Spenden</a><a href="#topliste">Top-Liste</a><a href="#bang">BANG!-Bestenliste</a></nav>
+    <p>Spenden laufen über PayPal an Matthias Ax.</p>
+  </div>
+</footer>
+
+<script>
+/* ================= HIER PFLEGEN =================
+   PAYPAL_ME: dein Name aus dem PayPal.me-Link, z. B. 'MaxMuster' für paypal.me/MaxMuster
+   SPENDEN:   ein Eintrag je Spende. beispiel:true = nur Muster (wird mit "Beispiel" markiert
+              und automatisch ausgeblendet, sobald es mindestens eine echte Spende gibt).
+   SIEGE:     ein Eintrag je Spieler mit Anzahl Siege.                                      */
+const PAYPAL_ME = '';
+
+const SPENDEN = [
+  { name: 'Matthias Ax', betrag: 2000, beispiel: true },
+  // { name: 'Vorname Nachname', betrag: 50 },
+];
+
+const SIEGE = [
+  { name: 'Matthias', siege: 7, beispiel: true },
+  { name: 'Jonas', siege: 5, beispiel: true },
+  { name: 'Tim', siege: 4, beispiel: true },
+  { name: 'Ben', siege: 2, beispiel: true },
+  { name: 'Luca', siege: 1, beispiel: true },
+];
+/* ================================================ */
+</script>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const eur = n => new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
+
+  /* Ansichten: Start und BANG! */
+  const vStart = $('v-start'), vBang = $('v-bang');
+  const navLinks = document.querySelectorAll('.links a');
+  function route() {
+    const h = location.hash.slice(1);
+    const bang = h === 'bang' || h === 'siege';
+    vStart.hidden = bang;
+    vBang.hidden = !bang;
+    document.title = bang ? 'BANG! Bestenliste – Die Jungs' : 'Die Jungs';
+    navLinks.forEach(a => a.toggleAttribute('aria-current', bang && a.getAttribute('href') === '#bang'));
+    const ziel = h && h !== 'start' && h !== 'bang' ? $(h) : null;
+    if (ziel) ziel.scrollIntoView();
+    else if (h) window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', route);
+  route();
+
+  /* Galerie: Platzhalter, wenn ein Foto fehlt */
+  const gal = $('galerie');
+  gal.querySelectorAll('img').forEach(img => {
+    const leer = () => img.closest('.rahmen').classList.add('leer');
+    const da = () => img.closest('.rahmen').classList.remove('leer');
+    if (img.complete && !img.naturalWidth) leer();
+    img.addEventListener('error', leer);
+    img.addEventListener('load', da);
+  });
+  const blaettern = d => {
+    const f = gal.querySelector('figure');
+    gal.scrollTo({ left: gal.scrollLeft + d * (f.offsetWidth + 16), behavior: 'smooth' });
+  };
+  $('zurueck').addEventListener('click', () => blaettern(-1));
+  $('weiter').addEventListener('click', () => blaettern(1));
+  gal.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); blaettern(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); blaettern(1); }
+  });
+
+  /* Spenden */
+  let betrag = 20;
+  const pp = $('paypal'), chips = document.querySelectorAll('.chip'), eigen = $('eigen');
+  function zeigeBetrag() {
+    pp.textContent = eur(betrag) + ' mit PayPal spenden';
+    pp.href = PAYPAL_ME ? 'https://www.paypal.me/' + encodeURIComponent(PAYPAL_ME) + '/' + betrag + 'EUR' : '#spenden';
+  }
+  chips.forEach(c => c.addEventListener('click', () => {
+    betrag = Number(c.dataset.b);
+    chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
+    eigen.value = '';
+    zeigeBetrag();
+  }));
+  eigen.addEventListener('input', () => {
+    const v = Math.round(Number(eigen.value));
+    if (v >= 1) {
+      betrag = v;
+      chips.forEach(x => x.setAttribute('aria-pressed', 'false'));
+      zeigeBetrag();
+    }
+  });
+  pp.addEventListener('click', e => {
+    if (!PAYPAL_ME) { e.preventDefault(); $('pphinweis').hidden = false; }
+  });
+  zeigeBetrag();
+
+  /* Top-Liste der Spender */
+  const echt = SPENDEN.filter(s => !s.beispiel);
+  const liste = (echt.length ? echt : SPENDEN)
+    .map(s => ({ name: s.name, betrag: Number(s.betrag) || 0, beispiel: !!s.beispiel }))
+    .sort((a, b) => b.betrag - a.betrag);
+  const summe = echt.reduce((t, s) => t + (Number(s.betrag) || 0), 0);
+  $('summe').textContent = echt.length
+    ? 'Bisher ' + eur(summe) + ' von ' + echt.length + (echt.length === 1 ? ' Spender' : ' Spendern') + '. Danke!'
+    : 'Noch keine echten Spenden eingetragen. Deine kann die erste sein.';
+  const reihe = [liste[1], liste[0], liste[2]], plaetze = [2, 1, 3];
+  $('podest').innerHTML = reihe.map((s, i) => {
+    const wer = s
+      ? '<b>' + esc(s.name) + '</b><span class="eur">' + esc(eur(s.betrag)) + '</span>' + (s.beispiel ? '<em class="bsp">Beispiel</em>' : '')
+      : '<b class="offen">Noch frei</b><a href="#spenden">Dein Name hier?</a>';
+    return '<div class="stufe p' + plaetze[i] + '"><div class="wer">' + wer + '</div><div class="block" aria-label="Platz ' + plaetze[i] + '">' + plaetze[i] + '</div></div>';
+  }).join('');
+  const max = Math.max(1, ...liste.map(s => s.betrag));
+  $('rest').innerHTML = liste.slice(3).map((s, i) =>
+    '<li><span class="nr">' + (i + 4) + '</span><span class="nm">' + esc(s.name) + '</span><b>' + esc(eur(s.betrag)) + '</b><span class="bal"><i style="width:' + (s.betrag / max * 100).toFixed(1) + '%"></i></span></li>'
+  ).join('');
+  $('bsp-hinweis').hidden = !liste.some(s => s.beispiel);
+
+  /* Siege-Bestenliste */
+  const stern = '<svg viewBox="0 0 24 24" width="30" height="30" role="img" aria-label="Platz 1"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#c4331a"/></svg>';
+  const sg = SIEGE.map(s => ({ name: s.name, siege: Math.max(0, Number(s.siege) || 0) })).sort((a, b) => b.siege - a.siege);
+  const maxS = Math.max(1, ...sg.map(s => s.siege));
+  $('siegliste').innerHTML = sg.length ? sg.map(s => {
+    const rang = 1 + sg.filter(x => x.siege > s.siege).length;
+    return '<li' + (rang === 1 ? ' class="erster"' : '') + '><span class="nr">' + (rang === 1 ? stern : rang) + '</span><span class="nm">' + esc(s.name) +
+      '</span><span class="balken"><i style="width:' + (s.siege / maxS * 100).toFixed(1) + '%"></i></span><span class="zahl">' + s.siege + '<small>' + (s.siege === 1 ? 'Sieg' : 'Siege') + '</small></span></li>';
+  }).join('') : '<li><span class="nr">–</span><span class="nm">Noch keine Siege eingetragen</span></li>';
+  $('siege-bsp').hidden = !SIEGE.some(s => s.beispiel);
+}
+</script>
+</body>
+</html>
